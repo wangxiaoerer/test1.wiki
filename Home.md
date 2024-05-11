@@ -31,8 +31,8 @@ Please refer to the following link for authentication rules: [API Protocol](http
 |sourceAddress|string  |No   |  sourceaddress (must be 1-20 digits or English letters) |
 |sysMessageId |string  |No   |  The user-defined messageid, which is between 10 and 50 characters in length and of the type [0-9a-zA-Z-] (this field does not take effect if there are more than one mobile phone number). |
 |shortLink|string  |No   | Short chain, the data comes from the short chain list; If you assign a value here, the text message content must contain #1# to work, please note  |
-|drUrl|string  |No   |  This parameter specifies whether to collect user click behaviors. If you select collect user click behaviors, you can view the number information of the short link in the console. Parameter: 1: Collect; 0: do not collect. The default value is collection. |
 |linkVerbose|string  |No   |  This parameter specifies whether to collect user click behaviors. If you select collect user click behaviors, you can view the number information of the short link in the console. Parameter: 1: Collect; 0: do not collect. The default value is collection. |
+|drUrl|string  |No   |  dr push address (if dr push address is also configured on the SMS application, priority is given to pushing dr to the address configured on this interface) ;(if there is more than one mobile phone number, this field does not take effect, please contact noc and set it to the specific SMS application) |
 |ext|string  |No   |  The pass-through field, which is a custom information and is returned as it is in the receipt. Only http requests are supported. This field does not take effect if there are more than one mobile phone number. |
 
 **Request Example**
@@ -76,7 +76,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/mtsend_v2' \
 |code|说明|
 |----- |-----|
 |0 |The request is successful.  |
-|1000~10XX |For more information,refer to the API authentication section for details |
+|1000~10XX |The result code. For more information, see [Response Code description](https://github.com/nxtele/http-api-document/wiki/API接口调用约定#cjcwm) |
 |1 |The application is unavailable or the key is incorrect.   |
 |2 |The parameter is incorrect or empty.  |
 |3 |The balance isn't enough   |
