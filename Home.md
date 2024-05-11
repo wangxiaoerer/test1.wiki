@@ -76,7 +76,7 @@ curl --location --request POST 'http://api2.nxcloud.com/api/sms/mtsend_v2' \
 |code|说明|
 |----- |-----|
 |0 |The request is successful.  |
-|1000~10XX |For more information,[Common API authentication error codes](https://github.com/nxtele/http-api-document/wiki/API接口调用约定#cjcwm) |
+|1000~10XX |For more information,refer to the API authentication section for details |
 |1 |The application is unavailable or the key is incorrect.   |
 |2 |The parameter is incorrect or empty.  |
 |3 |The balance isn't enough   |
